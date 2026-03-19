@@ -1,0 +1,19 @@
+{
+  "name": "daytona-opencode-poc",
+  "version": "1.0.0",
+  "description": "Daytona sandbox + Astro clone + opencode streaming via SSE",
+  "type": "module",
+  "scripts": {
+    "start": "tsx index.ts",
+    "server": "tsx src/server.ts"
+  },
+  "dependencies": {
+    "@daytonaio/sdk": "^0.150.0",
+    "dotenv": "^16.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.0.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.0.0"
+  }
+}
